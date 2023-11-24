@@ -17,3 +17,7 @@ Reports are made to SPHD on progress of the Ontology and Vocabularies. Once is h
 An alternative would be that SPHD could recommend a "release" to PHC, who would formalise the "release".
 
 This process of development and endorsement uncouples the work from the governance process; once a 'release' is scheduled for SPHD/PHC acceptance, the 'state' at that release point would not change but work would apply to the creation of the next release.
+
+## "Releases" on Github
+* [GitHub Docs: About releases ](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+
